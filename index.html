@@ -6,7 +6,7 @@
 <title>Owen Wilson - Graphics Programmer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,560;0,9..144,650;1,9..144,500;1,9..144,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
 </div>
 
 <nav>
-  <div class="mark">OW</div>
+  <a class="mark" href="#top">Owen Wilson</a>
   <div class="navlinks">
     <a href="#work">Projects</a>
     <a href="#contact">Contact</a>
@@ -28,11 +28,10 @@
   </div>
 </nav>
 
+<main class="sheet" id="top">
 <section class="hero">
   <div class="kicker">Dallas, TX · Graphics Programmer</div>
-  <h1>Owen<span class="last">Wilson</span></h1>
-  <p class="tag">Computer graphics are cool, I think?</p>
-  <div class="scrollcue" aria-hidden="true"></div>
+  <h1>Owen Wilson</h1>
 </section>
 
 <section class="about">
@@ -48,7 +47,6 @@
 
 <section id="work" class="section-head">
   <h2>Selected work
-    <svg viewBox="0 0 300 12" preserveAspectRatio="none"><path d="M2 8 C 60 2, 120 12, 180 6 S 260 2, 298 8" stroke="var(--coral)" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
   </h2>
   <p>Five projects, ordered by how proud I am of it.</p>
 </section>
@@ -56,7 +54,6 @@
 <div class="gallery">
   <article class="project">
     <div class="card">
-      <div class="tape"></div>
       <span class="project-num">Aug - Sep, 2026</span>
       <h3>Game Engine</h3>
       <p class="desc">A C++ game engine built from scratch, currently using OpenGL for rendering with Vulkan planned as a second graphics API. The project is aimed at building a modular engine for game development, with a focus on proper software architecture</p>
@@ -71,7 +68,7 @@
         <a class="stub" href="https://github.com/O1Wilson/Game-Engine" target="_blank" rel="noopener">View on Github</a>
       </div>
       <details class="more">
-        <summary><span class="plus">+</span> How it's structured</summary>
+        <summary>How it's structured</summary>
         <div class="more-body">
           The engine core owns the graphics, rendering, and input systems, manages the application lifecycle, and runs the main loop. On top of it, an Application layer defines the game-specific implementation with its own init, update, and shutdown behavior. The graphics layer separates the GraphicsAPI, ShaderProgram, and VertexLayout.
         </div>
@@ -97,7 +94,6 @@
 
   <article class="project flip">
     <div class="card">
-      <div class="tape"></div>
       <span class="project-num">Aug - Sep, 2026</span>
       <h3>C++ Ray Tracer</h3>
       <p class="desc">A ray tracer built entirely in C++ with no additional libraries. It's modeled primarily around path tracing, with functionality supporting anti-aliasing, lighting, refraction and reflection, and depth of field.</p>
@@ -130,7 +126,6 @@
 
   <article class="project">
     <div class="card">
-      <div class="tape"></div>
       <span class="project-num">Feb - Mar, 2025</span>
       <h3>OpenGL Fluid Simulation</h3>
       <p class="desc">A CPU-based fluid simulation built in C++ and OpenGL using Jos Stam's Stable Fluids method. The project simulates smoke-like fluid behavior by solving velocity and density fields on a grid and rendering the results in real time.</p>
@@ -145,7 +140,7 @@
         <a class="stub" href="https://github.com/O1Wilson/GLFLuidSim" target="_blank" rel="noopener">View on Github</a>
       </div>
       <details class="more">
-        <summary><span class="plus">+</span> How the simulation runs each frame</summary>
+        <summary>How the simulation runs each frame</summary>
         <div class="more-body">
           <ol class="steps">
             <li><strong>Add forces</strong> - external forces are introduced from injected velocity.</li>
@@ -171,7 +166,6 @@
 
   <article class="project flip">
     <div class="card">
-      <div class="tape"></div>
       <span class="project-num">Dec - Jan, 2025</span>
       <h3>Unity Compute Shader Optimization</h3>
       <p class="desc">A Unity compute shader project that renders a 3D graph made of geometric shapes - each cube instanced on the GPU based on where it should sit in a mathematical function, like waves, ripples, and spheres. An HLSL shader colors the cubes based on position, adding depth and variation across the surface.</p>
@@ -186,7 +180,7 @@
         <a class="stub" href="https://github.com/O1Wilson/ComputeShaderGraph" target="_blank" rel="noopener">View on Github</a>
       </div>
       <details class="more">
-        <summary><span class="plus">+</span> Notes</summary>
+        <summary>Notes</summary>
         <div class="more-body">
           Built with the help of Jasper Flick's tutorials at CatlikeCoding, which were a big part of understanding procedural generation, Unity's Burst compiler, and GPU instancing.
         </div>
@@ -210,7 +204,6 @@
 
   <article class="project">
     <div class="card">
-      <div class="tape"></div>
       <span class="project-num">Jan - Feb, 2025</span>
       <h3>OpenGL Lighting Renderer</h3>
       <p class="desc">A renderer built in C++ and OpenGL as a learning project for computer graphics fundamentals. Key features include Blinn-Phong lighting, shadow mapping, cube maps, post processing, depth testing, model loading, and shader creation.</p>
@@ -261,6 +254,8 @@
     </a>
   </div>
 </section>
+
+</main>
 
 <footer>These words are being read</footer>
 
